@@ -1,7 +1,6 @@
 # 🛡️ Clans (Advanced Clan System)
 
 # ========================================
-#     Version: 1.0
 # Discord: https://discord.gg/XCWzCRtxgq
 #    Author: Chilzi
 # ========================================
